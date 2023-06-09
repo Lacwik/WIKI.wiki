@@ -4,12 +4,9 @@
     - [asd2]()
 
 <details>
-<summary>Click this to collapse/fold.</summary>
+<summary>- [Email](https://github.com/Lacwik/WIKI/wiki/Email)</summary>
 
-These details _remain_ **hidden** until expanded.
-
-```
-PASTE LOGS HERE
-```
+- [asd]()
+- [asd2]()
 
 </details>
