@@ -3,8 +3,9 @@
     - [asd]()
     - [asd2]()
 
+- [Email](https://github.com/Lacwik/WIKI/wiki/Email)
 <details>
-- [Email](https://github.com/Lacwik/WIKI/wiki/Email)<summary></summary>
+<summary></summary>
 
 - [asd]()
 - [asd2]()
