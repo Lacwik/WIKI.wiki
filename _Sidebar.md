@@ -28,8 +28,12 @@
 
 <!--- ############################## -->
 <details><summary>Postfix</summary>
+<blockquote>
+
 - [Linux configuration](https://github.com/Lacwik/WIKI/wiki/.NET-Email-system)
 - [Windows Server configuration](https://github.com/Lacwik/WIKI/wiki/.NET-Email-system)
+
+</blockquote>
 </details>
 
 </blockquote>
