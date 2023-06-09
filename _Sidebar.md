@@ -6,12 +6,12 @@
 <details>
 <summary>Email</summary>
 
-<details>
-<summary>Postfix</summary>
+    <details>
+    <summary>Postfix</summary>
 
-- [asd]()
-- [asd2]()
+    - [asd]()
+    - [asd2]()
 
-</details>
+    </details>
 
 </details>
