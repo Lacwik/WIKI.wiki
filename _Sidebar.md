@@ -1,8 +1,8 @@
-<details>
-
 
 <details>
 <summary>Server</summary>
+<blockquote>
+
 
 <details>
 <summary>Linux</summary>
@@ -14,11 +14,11 @@
 
 </details>
 
-</details>
+</blockquote></details>
 
-
-
+<details>
 <summary>Email</summary>
+<blockquote>
 
 <details>
 <summary>.NET</summary>
@@ -27,9 +27,5 @@
 
 </details>
 
+</blockquote></details>
 
-
-
-
-
-</details>
