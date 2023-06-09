@@ -1,2 +1,2 @@
-- [](Home)
-- [https://github.com/Lacwik/WIKI/wiki/Email](Email)
+- [Home]()
+- [Email](https://github.com/Lacwik/WIKI/wiki/Email)
